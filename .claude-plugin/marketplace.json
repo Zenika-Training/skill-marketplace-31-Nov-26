@@ -1,0 +1,16 @@
+{
+  "name": "aidd-trainee-marketplace",
+  "owner": {
+    "name": "Zenika AI-Driven Dev Trainees"
+  },
+  "metadata": {
+    "description": "Skills and plugins shared by trainees of the AI-Driven Development Advanced course"
+  },
+  "plugins": [
+    {
+      "name": "hello-skill",
+      "source": "./plugins/hello-skill",
+      "description": "Starter plugin showing the minimum structure of a shared skill. Copy it to build your own."
+    }
+  ]
+}

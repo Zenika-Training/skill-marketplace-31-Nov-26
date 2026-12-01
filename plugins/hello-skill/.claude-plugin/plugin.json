@@ -1,0 +1,8 @@
+{
+  "name": "hello-skill",
+  "version": "0.1.0",
+  "description": "Starter plugin showing the minimum structure of a shared skill.",
+  "author": {
+    "name": "Zenika AI-Driven Dev Trainees"
+  }
+}
