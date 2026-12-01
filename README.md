@@ -5,7 +5,7 @@ A Claude Code plugin marketplace where trainees share the skills they build in t
 ## Use the marketplace
 
 ```bash
-claude plugin marketplace add Zenika-Training/skill-marketplace-31-Nov-26
+claude plugin marketplace add Hayden-Zenika/skill-marketplace-31-Nov-26
 claude plugin install hello-skill@aidd-trainee-marketplace
 ```
 
@@ -28,7 +28,7 @@ Remove it with `claude plugin marketplace remove aidd-trainee-marketplace`.
    ```
 5. Validate: `claude plugin validate .`
 6. Test locally: `claude plugin marketplace add ./` then `claude plugin install <your-plugin-name>@aidd-trainee-marketplace`, and call `/<your-plugin-name>:<skill-name>` in a new session.
-7. Open a pull request from a branch `share/<your-plugin-name>`. Include the use case and your test results.
+7. Fork this repo (or push a branch if you were given write access) and open a pull request from a branch `share/<your-plugin-name>`. Include the use case and your test results.
 
 ## Rules
 
