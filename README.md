@@ -5,7 +5,7 @@ A Claude Code plugin marketplace where trainees share the skills they build in t
 ## Use the marketplace
 
 ```bash
-claude plugin marketplace add Hayden-Zenika/skill-marketplace-31-Nov-26
+claude plugin marketplace add Zenika-Training/skill-marketplace-31-Nov-26
 claude plugin install hello-skill@aidd-trainee-marketplace
 ```
 
